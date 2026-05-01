@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Housing Listings — TrustedKla Kampala</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ── Navigation ── -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-icon">🏠</div>
+        <div>
+          <div class="logo-text">TrustedKla</div>
+          <div class="logo-sub">Kampala, Uganda</div>
+        </div>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="housing.html" class="active">Housing</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html" class="nav-cta btn">List Property</a>
+      </div>
+      <div class="nav-toggle" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+    <div class="nav-mobile" id="mobileNav">
+      <a href="index.html">Home</a>
+      <a href="housing.html" class="active">Housing</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+      <a href="contact.html" class="btn btn-primary" style="margin-top:8px;justify-content:center;">List Property</a>
+    </div>
+  </nav>
+
+  <!-- ── Page Hero ── -->
+  <div class="page-hero">
+    <div class="page-hero-inner">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <span>Housing</span>
+      </div>
+      <h1>Rental Houses & Apartments</h1>
+      <p>Browse verified rentals across all Kampala divisions — from studios to family homes.</p>
+    </div>
+  </div>
+
+  <!-- ── Filters Bar ── -->
+  <div class="filters-bar">
+    <div class="filters-inner">
+      <span class="filter-pill active">All Types</span>
+      <span class="filter-pill">Apartments</span>
+      <span class="filter-pill">Standalone</span>
+      <span class="filter-pill">Studios</span>
+      <span class="filter-pill">Mansions</span>
+      <span class="filter-pill">Commercial</span>
+      <span class="filter-pill">Furnished</span>
+      <span class="filter-count">Showing 9 of 1,240 listings</span>
+    </div>
+  </div>
+
+  <!-- ── Listings Grid ── -->
+  <section style="background: var(--sand);">
+    <div class="container">
+      <div class="house-grid">
+
+        <!-- Card 1 -->
+        <div class="house-card">
+          <div class="house-card-img">
+            <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=600&q=80" alt="Modern apartment Kololo" />
+            <div class="badge-group">
+              <span class="house-type-badge">Apartment</span>
+              <span class="verified-badge">Verified</span>
+            </div>
+          </div>
+          <div class="house-card-body">
+            <div class="house-card-top">
+              <div class="house-price">UGX 1,200,000 <span>/ month</span></div>
+            </div>
+            <div class="house-title">Modern 3-Bedroom Apartment</div>
+            <div class="house-location">Kololo, Kampala Central</div>
+            <p class="house-desc">Spacious, sunlit apartment with balcony views, borehole water, 24hr security, and backup generator. Close to embassies and Kololo Airstrip.</p>
+            <div class="house-features">
+              <span class="house-feat">🛏 3 Beds</span>
+              <span class="house-feat">🚿 2 Baths</span>
+              <span class="house-feat">🅿️ Parking</span>
+              <span class="house-feat">🔒 Security</span>
+            </div>
+            <div class="house-card-footer">
+              <span class="verified-badge">Verified</span>
+              <a href="contact.html" class="btn btn-primary" style="padding:9px 20px;font-size:.85rem;">Enquire Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="house-card">
+          <div class="house-card-img">
+            <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=600&q=80" alt="Family home Ntinda" />
+            <div class="badge-group">
+              <span class="house-type-badge">Standalone</span>
+              <span class="verified-badge">Verified</span>
+            </div>
+          </div>
+          <div class="house-card-body">
+            <div class="house-card-top">
+              <div class="house-price">UGX 2,500,000 <span>/ month</span></div>
+            </div>
+            <div class="house-title">4-Bedroom Family Home</div>
+            <div class="house-location">Ntinda, Nakawa Division</div>
+            <p class="house-desc">Walled compound with large garden, servants' quarters, borehole, DSTV satellite dish, and gated estate access near Ntinda Shopping Centre.</p>
+            <div class="house-features">
+              <span class="house-feat">🛏 4 Beds</span>
+              <span class="house-feat">🚿 3 Baths</span>
+              <span class="house-feat">🌳 Garden</span>
+              <span class="house-feat">🏠 SQ</span>
+            </div>
+            <div class="house-card-footer">
+              <span class="verified-badge">Verified</span>
+              <a href="contact.html" class="btn btn-primary" style="padding:9px 20px;font-size:.85rem;">Enquire Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="house-card">
+          <div class="house-card-img">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80" alt="Studio Bukoto" />
+            <div class="badge-group">
+              <span class="house-type-badge">Studio</span>
+              <span class="verified-badge">Verified</span>
+            </div>
+          </div>
+          <div class="house-card-body">
+            <div class="house-card-top">
+              <div class="house-price">UGX 450,000 <span>/ month</span></div>
+            </div>
+            <div class="house-title">Cozy Self-Contained Studio</div>
+            <div class="house-location">Bukoto, Kawempe Division</div>
+            <p class="house-desc">Clean, tiled studio ideal for students and professionals. Solar power backup, shared compound, walking distance from Bukoto market.</p>
+            <div class="house-features">
+              <span class="house-feat">🛏 1 Bed</span>
+              <span class="house-feat">🚿 1 Bath</span>
+              <span class="house-feat">⚡ Solar</span>
+            </div>
+            <div class="house-card-footer">
+              <span class="verified-badge">Verified</span>
+              <a href="contact.html" class="btn btn-primary" style="padding:9px 20px;font-size:.85rem;">Enquire Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="house-card">
+          <div class="house-card-img">
+            <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=600&q=80" alt="Luxury villa Muyenga" />
+            <div class="badge-group">
+              <span class="house-type-badge">Villa</span>
+              <span class="verified-badge">Verified</span>
+            </div>
+          </div>
+          <div class="house-card-body">
+            <div class="house-card-top">
+              <div class="house-price">UGX 5,000,000 <span>/ month</span></div>
+            </div>
+            <div class="house-title">Luxury 5-Bedroom Villa</div>
+            <div class="house-location">Muyenga, Makindye Division</div>
+            <p class="house-desc">Stunning hilltop villa with panoramic Lake Victoria views. Swimming pool, smart home system, private gym, and 3 parking bays.</p>
+            <div class="house-features">
+              <span class="house-feat">🛏 5 Beds</span>
+              <span class="house-feat">🚿 4 Baths</span>
+              <span class="house-feat">🏊 Pool</span>
+              <span class="house-feat">🅿️ 3 Cars</span>
+            </div>
+            <div class="house-card-footer">
+              <span class="verified-badge">Verified</span>
+              <a href="contact.html" class="btn btn-primary" style="padding:9px 20px;font-size:.85rem;">Enquire Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="house-card">
+          <div class="house-card-img">
+            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&q=80" alt="2 bedroom Rubaga" />
+            <div class="badge-group">
+              <span class="house-type-badge">Apartment</span>
+              <span class="verified-badge">Verified</span>
+            </div>
+          </div>
+          <div class="house-card-body">
+            <div class="house-card-top">
+              <div class="house-price">UGX 750,000 <span>/ month</span></div>
+            </div>
+            <div class="house-title">2-Bedroom Apartment</div>
+            <div class="house-location">Lubaga, Rubaga Division</div>
+            <p class="house-desc">Neat and affordable 2-bed apartment with tiled floors, NWSC piped water, Umeme connection and calm residential setting.</p>
+            <div class="house-features">
+              <span class="house-feat">🛏 2 Beds</span>
+              <span class="house-feat">🚿 1 Bath</span>
+              <span class="house-feat">💧 Piped Water</span>
+            </div>
+            <div class="house-card-footer">
+              <span class="verified-badge">Verified</span>
+              <a href="contact.html" class="btn btn-primary" style="padding:9px 20px;font-size:.85rem;">Enquire Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="house-card">
+          <div class="house-card-img">
+            <img src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=600&q=80" alt="Bungalow Kira" />
+            <div class="badge-group">
+              <span class="house-type-badge">Bungalow</span>
+              <span class="verified-badge">Verified</span>
+            </div>
+          </div>
+          <div class="house-card-body">
+            <div class="house-card-top">
+              <div class="house-price">UGX 1,800,000 <span>/ month</span></div>
+            </div>
+            <div class="house-title">3-Bedroom Bungalow</div>
+            <div class="house-location">Kira Town, Wakiso District</div>
+            <p class="house-desc">Quiet bungalow in a growing estate near Kira Municipality. Good roads, borehole, large compound, and 10 minutes to Kampala city.</p>
+            <div class="house-features">
+              <span class="house-feat">🛏 3 Beds</span>
+              <span class="house-feat">🚿 2 Baths</span>
+              <span class="house-feat">🌳 Compound</span>
+            </div>
+            <div class="house-card-footer">
+              <span class="verified-badge">Verified</span>
+              <a href="contact.html" class="btn btn-primary" style="padding:9px 20px;font-size:.85rem;">Enquire Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 7 -->
+        <div class="house-card">
+          <div class="house-card-img">
+            <img src="https://images.unsplash.com/photo-1574362848149-11496d93a7c7?w=600&q=80" alt="Furnished Naguru" />
+            <div class="badge-group">
+              <span class="house-type-badge">Furnished</span>
+              <span class="verified-badge">Verified</span>
+            </div>
+          </div>
+          <div class="house-card-body">
+            <div class="house-card-top">
+              <div class="house-price">UGX 2,000,000 <span>/ month</span></div>
+            </div>
+            <div class="house-title">Fully Furnished 3-Bed Flat</div>
+            <div class="house-location">Naguru, Nakawa Division</div>
+            <p class="house-desc">Move-in ready furnished flat with TV, WiFi, fridge, washing machine, air conditioning, and underground parking. Perfect for expats.</p>
+            <div class="house-features">
+              <span class="house-feat">🛏 3 Beds</span>
+              <span class="house-feat">🚿 2 Baths</span>
+              <span class="house-feat">📶 WiFi</span>
+              <span class="house-feat">❄️ AC</span>
+            </div>
+            <div class="house-card-footer">
+              <span class="verified-badge">Verified</span>
+              <a href="contact.html" class="btn btn-primary" style="padding:9px 20px;font-size:.85rem;">Enquire Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 8 -->
+        <div class="house-card">
+          <div class="house-card-img">
+            <img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=600&q=80" alt="Townhouse Mengo" />
+            <div class="badge-group">
+              <span class="house-type-badge">Townhouse</span>
+              <span class="verified-badge">Verified</span>
+            </div>
+          </div>
+          <div class="house-card-body">
+            <div class="house-card-top">
+              <div class="house-price">UGX 1,500,000 <span>/ month</span></div>
+            </div>
+            <div class="house-title">2-Storey Townhouse</div>
+            <div class="house-location">Mengo, Rubaga Division</div>
+            <p class="house-desc">Elegant townhouse near Mengo Hospital with private entrance, balcony, servants' room, and rooftop terrace with city views.</p>
+            <div class="house-features">
+              <span class="house-feat">🛏 3 Beds</span>
+              <span class="house-feat">🚿 2 Baths</span>
+              <span class="house-feat">🏠 Rooftop</span>
+            </div>
+            <div class="house-card-footer">
+              <span class="verified-badge">Verified</span>
+              <a href="contact.html" class="btn btn-primary" style="padding:9px 20px;font-size:.85rem;">Enquire Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 9 -->
+        <div class="house-card">
+          <div class="house-card-img">
+            <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=600&q=80" alt="Single room Kisenyi" />
+            <div class="badge-group">
+              <span class="house-type-badge">Single Room</span>
+              <span class="verified-badge">Verified</span>
+            </div>
+          </div>
+          <div class="house-card-body">
+            <div class="house-card-top">
+              <div class="house-price">UGX 150,000 <span>/ month</span></div>
+            </div>
+            <div class="house-title">Affordable Self-Contained Room</div>
+            <div class="house-location">Kisenyi, Kampala Central</div>
+            <p class="house-desc">Clean single self-contained room in a well-managed compound. Shared borehole water, lockable store, convenient to city centre and markets.</p>
+            <div class="house-features">
+              <span class="house-feat">🛏 1 Bed</span>
+              <span class="house-feat">🚿 En-suite</span>
+              <span class="house-feat">🔐 Lockup</span>
+            </div>
+            <div class="house-card-footer">
+              <span class="verified-badge">Verified</span>
+              <a href="contact.html" class="btn btn-primary" style="padding:9px 20px;font-size:.85rem;">Enquire Now</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Load more -->
+      <div style="text-align:center;margin-top:48px;">
+        <a href="#" class="btn btn-outline" style="padding:14px 40px;">Load More Listings</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Footer ── -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">
+          <div class="logo-icon">🏠</div>
+          <div>
+            <div class="logo-text">TrustedKla</div>
+            <div class="logo-sub">Kampala, Uganda</div>
+          </div>
+        </a>
+        <p>Kampala's most trusted platform for finding verified rental houses and reliable local service providers.</p>
+        <div class="footer-social">
+          <a href="#" class="social-link">f</a>
+          <a href="#" class="social-link">𝕏</a>
+          <a href="#" class="social-link">in</a>
+          <a href="#" class="social-link">📱</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Housing</h5>
+        <ul>
+          <li><a href="housing.html">All Listings</a></li>
+          <li><a href="housing.html">Apartments</a></li>
+          <li><a href="housing.html">Standalone Homes</a></li>
+          <li><a href="housing.html">Studios</a></li>
+          <li><a href="housing.html">Commercial Spaces</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Services</h5>
+        <ul>
+          <li><a href="services.html">All Providers</a></li>
+          <li><a href="services.html">Plumbers</a></li>
+          <li><a href="services.html">Electricians</a></li>
+          <li><a href="services.html">Mechanics</a></li>
+          <li><a href="services.html">Cleaners</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Company</h5>
+        <ul>
+          <li><a href="contact.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Use</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 TrustedKla. All rights reserved. Kampala, Uganda.</span>
+      <div style="display:flex;gap:20px;">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('mobileNav').classList.toggle('open');
+    }
+    document.querySelectorAll('.filter-pill').forEach(pill => {
+      pill.addEventListener('click', () => {
+        document.querySelectorAll('.filter-pill').forEach(p => p.classList.remove('active'));
+        pill.classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>

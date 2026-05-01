@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Service Providers — TrustedKla Kampala</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ── Navigation ── -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-icon">🏠</div>
+        <div>
+          <div class="logo-text">TrustedKla</div>
+          <div class="logo-sub">Kampala, Uganda</div>
+        </div>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="housing.html">Housing</a>
+        <a href="services.html" class="active">Services</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html" class="nav-cta btn">List Property</a>
+      </div>
+      <div class="nav-toggle" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+    <div class="nav-mobile" id="mobileNav">
+      <a href="index.html">Home</a>
+      <a href="housing.html">Housing</a>
+      <a href="services.html" class="active">Services</a>
+      <a href="contact.html">Contact</a>
+      <a href="contact.html" class="btn btn-primary" style="margin-top:8px;justify-content:center;">List Property</a>
+    </div>
+  </nav>
+
+  <!-- ── Page Hero ── -->
+  <div class="page-hero">
+    <div class="page-hero-inner">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <span>Services</span>
+      </div>
+      <h1>Local Service Providers</h1>
+      <p>Verified plumbers, electricians, mechanics and more — rated by your Kampala neighbours.</p>
+    </div>
+  </div>
+
+  <!-- ── Filters Bar ── -->
+  <div class="filters-bar">
+    <div class="filters-inner">
+      <span class="filter-pill active">All Services</span>
+      <span class="filter-pill">🔧 Plumbers</span>
+      <span class="filter-pill">⚡ Electricians</span>
+      <span class="filter-pill">🔩 Mechanics</span>
+      <span class="filter-pill">🧹 Cleaners</span>
+      <span class="filter-pill">🪟 Painters</span>
+      <span class="filter-pill">🏗️ Builders</span>
+      <span class="filter-pill">🌿 Gardeners</span>
+      <span class="filter-count">Showing 12 of 380+ providers</span>
+    </div>
+  </div>
+
+  <!-- ── Services Section ── -->
+  <section style="background: var(--sand);">
+    <div class="container">
+
+      <!-- Plumbers -->
+      <div style="margin-bottom:56px;">
+        <div style="display:flex;align-items:center;gap:14px;margin-bottom:28px;">
+          <div style="width:46px;height:46px;background:var(--clay);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.3rem;flex-shrink:0;">🔧</div>
+          <div>
+            <h3 style="font-family:'DM Sans',sans-serif;font-size:1.1rem;font-weight:700;color:var(--earth);margin-bottom:2px;">Plumbers</h3>
+            <p style="font-size:.82rem;color:var(--muted);">14 verified plumbers in Kampala</p>
+          </div>
+        </div>
+        <div class="service-grid">
+
+          <div class="service-card">
+            <div class="service-card-header">
+              <div class="service-avatar av-blue">🔧</div>
+              <div>
+                <div class="service-name">Moses Ssemakula</div>
+                <div class="service-category-tag">Plumber</div>
+              </div>
+            </div>
+            <div class="service-rating">
+              <span class="stars">★★★★★</span>
+              <span class="rating-score">4.9</span>
+              <span class="rating-count">(87 reviews)</span>
+            </div>
+            <div class="service-info">
+              <div class="service-info-row"><span class="info-icon">📞</span> +256 700 123 456</div>
+              <div class="service-info-row"><span class="info-icon">📍</span> Ntinda, Nakawa</div>
+              <div class="service-info-row"><span class="info-icon">🕐</span> Mon–Sat, 7am–7pm</div>
+              <div class="service-info-row"><span class="info-icon">💼</span> 8 years experience</div>
+            </div>
+            <div class="service-card-footer">
+              <a href="contact.html" class="btn btn-outline">Profile</a>
+              <a href="contact.html" class="btn btn-primary">Contact</a>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <div class="service-card-header">
+              <div class="service-avatar av-blue">🔧</div>
+              <div>
+                <div class="service-name">Patrick Mugerwa</div>
+                <div class="service-category-tag">Plumber</div>
+              </div>
+            </div>
+            <div class="service-rating">
+              <span class="stars">★★★★☆</span>
+              <span class="rating-score">4.5</span>
+              <span class="rating-count">(43 reviews)</span>
+            </div>
+            <div class="service-info">
+              <div class="service-info-row"><span class="info-icon">📞</span> +256 782 234 567</div>
+              <div class="service-info-row"><span class="info-icon">📍</span> Wandegeya, Kawempe</div>
+              <div class="service-info-row"><span class="info-icon">🕐</span> Mon–Sun, 8am–6pm</div>
+              <div class="service-info-row"><span class="info-icon">💼</span> 5 years experience</div>
+            </div>
+            <div class="service-card-footer">
+              <a href="contact.html" class="btn btn-outline">Profile</a>
+              <a href="contact.html" class="btn btn-primary">Contact</a>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <div class="service-card-header">
+              <div class="service-avatar av-blue">🔧</div>
+              <div>
+                <div class="service-name">Joseph Ategeka</div>
+                <div class="service-category-tag">Plumber & Tiler</div>
+              </div>
+            </div>
+            <div class="service-rating">
+              <span class="stars">★★★★★</span>
+              <span class="rating-score">4.7</span>
+              <span class="rating-count">(59 reviews)</span>
+            </div>
+            <div class="service-info">
+              <div class="service-info-row"><span class="info-icon">📞</span> +256 756 345 678</div>
+              <div class="service-info-row"><span class="info-icon">📍</span> Mengo, Rubaga</div>
+              <div class="service-info-row"><span class="info-icon">🕐</span> Mon–Sat, 7am–8pm</div>
+              <div class="service-info-row"><span class="info-icon">💼</span> 11 years experience</div>
+            </div>
+            <div class="service-card-footer">
+              <a href="contact.html" class="btn btn-outline">Profile</a>
+              <a href="contact.html" class="btn btn-primary">Contact</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Electricians -->
+      <div style="margin-bottom:56px;">
+        <div style="display:flex;align-items:center;gap:14px;margin-bottom:28px;">
+          <div style="width:46px;height:46px;background:var(--clay);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.3rem;flex-shrink:0;">⚡</div>
+          <div>
+            <h3 style="font-family:'DM Sans',sans-serif;font-size:1.1rem;font-weight:700;color:var(--earth);margin-bottom:2px;">Electricians</h3>
+            <p style="font-size:.82rem;color:var(--muted);">18 verified electricians in Kampala</p>
+          </div>
+        </div>
+        <div class="service-grid">
+
+          <div class="service-card">
+            <div class="service-card-header">
+              <div class="service-avatar av-orange">⚡</div>
+              <div>
+                <div class="service-name">Grace Nakamya</div>
+                <div class="service-category-tag">Electrician</div>
+              </div>
+            </div>
+            <div class="service-rating">
+              <span class="stars">★★★★★</span>
+              <span class="rating-score">4.8</span>
+              <span class="rating-count">(62 reviews)</span>
+            </div>
+            <div class="service-info">
+              <div class="service-info-row"><span class="info-icon">📞</span> +256 772 987 654</div>
+              <div class="service-info-row"><span class="info-icon">📍</span> Kololo, Central</div>
+              <div class="service-info-row"><span class="info-icon">🕐</span> Mon–Sun, 8am–6pm</div>
+              <div class="service-info-row"><span class="info-icon">💼</span> ERB Certified</div>
+            </div>
+            <div class="service-card-footer">
+              <a href="contact.html" class="btn btn-outline">Profile</a>
+              <a href="contact.html" class="btn btn-primary">Contact</a>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <div class="service-card-header">
+              <div class="service-avatar av-orange">⚡</div>
+              <div>
+                <div class="service-name">Samuel Tumwine</div>
+                <div class="service-category-tag">Electrician & Solar</div>
+              </div>
+            </div>
+            <div class="service-rating">
+              <span class="stars">★★★★★</span>
+              <span class="rating-score">4.9</span>
+              <span class="rating-count">(98 reviews)</span>
+            </div>
+            <div class="service-info">
+              <div class="service-info-row"><span class="info-icon">📞</span> +256 703 567 890</div>
+              <div class="service-info-row"><span class="info-icon">📍</span> Bukoto, Kawempe</div>
+              <div class="service-info-row"><span class="info-icon">🕐</span> Mon–Sat, 7am–7pm</div>
+              <div class="service-info-row"><span class="info-icon">💼</span> Solar specialist</div>
+            </div>
+            <div class="service-card-footer">
+              <a href="contact.html" class="btn btn-outline">Profile</a>
+              <a href="contact.html" class="btn btn-primary">Contact</a>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <div class="service-card-header">
+              <div class="service-avatar av-orange">⚡</div>
+              <div>
+                <div class="service-name">Doreen Atuhaire</div>
+                <div class="service-category-tag">Electrician</div>
+              </div>
+            </div>
+            <div class="service-rating">
+              <span class="stars">★★★★☆</span>
+              <span class="rating-score">4.4</span>
+              <span class="rating-count">(31 reviews)</span>
+            </div>
+            <div class="service-info">
+              <div class="service-info-row"><span class="info-icon">📞</span> +256 751 678 901</div>
+              <div class="service-info-row"><span class="info-icon">📍</span> Nateete, Rubaga</div>
+              <div class="service-info-row"><span class="info-icon">🕐</span> Mon–Sat, 8am–5pm</div>
+              <div class="service-info-row"><span class="info-icon">💼</span> 6 years experience</div>
+            </div>
+            <div class="service-card-footer">
+              <a href="contact.html" class="btn btn-outline">Profile</a>
+              <a href="contact.html" class="btn btn-primary">Contact</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Mechanics -->
+      <div style="margin-bottom:56px;">
+        <div style="display:flex;align-items:center;gap:14px;margin-bottom:28px;">
+          <div style="width:46px;height:46px;background:var(--clay);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.3rem;flex-shrink:0;">🔩</div>
+          <div>
+            <h3 style="font-family:'DM Sans',sans-serif;font-size:1.1rem;font-weight:700;color:var(--earth);margin-bottom:2px;">Auto Mechanics</h3>
+            <p style="font-size:.82rem;color:var(--muted);">22 verified mechanics in Kampala</p>
+          </div>
+        </div>
+        <div class="service-grid">
+
+          <div class="service-card">
+            <div class="service-card-header">
+              <div class="service-avatar av-green">🔩</div>
+              <div>
+                <div class="service-name">Ronald Kiggundu</div>
+                <div class="service-category-tag">Auto Mechanic</div>
+              </div>
+            </div>
+            <div class="service-rating">
+              <span class="stars">★★★★☆</span>
+              <span class="rating-score">4.6</span>
+              <span class="rating-count">(124 reviews)</span>
+            </div>
+            <div class="service-info">
+              <div class="service-info-row"><span class="info-icon">📞</span> +256 755 456 789</div>
+              <div class="service-info-row"><span class="info-icon">📍</span> Wandegeya, Kawempe</div>
+              <div class="service-info-row"><span class="info-icon">🕐</span> Mon–Sat, 7am–8pm</div>
+              <div class="service-info-row"><span class="info-icon">💼</span> Toyota & Nissan specialist</div>
+            </div>
+            <div class="service-card-footer">
+              <a href="contact.html" class="btn btn-outline">Profile</a>
+              <a href="contact.html" class="btn btn-primary">Contact</a>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <div class="service-card-header">
+              <div class="service-avatar av-green">🔩</div>
+              <div>
+                <div class="service-name">Fred Byamukama</div>
+                <div class="service-category-tag">Auto Mechanic</div>
+              </div>
+            </div>
+            <div class="service-rating">
+              <span class="stars">★★★★★</span>
+              <span class="rating-score">4.8</span>
+              <span class="rating-count">(77 reviews)</span>
+            </div>
+            <div class="service-info">
+              <div class="service-info-row"><span class="info-icon">📞</span> +256 778 234 891</div>
+              <div class="service-info-row"><span class="info-icon">📍</span> Kireka, Nakawa</div>
+              <div class="service-info-row"><span class="info-icon">🕐</span> Mon–Sat, 7am–6pm</div>
+              <div class="service-info-row"><span class="info-icon">💼</span> All models, body & engine</div>
+            </div>
+            <div class="service-card-footer">
+              <a href="contact.html" class="btn btn-outline">Profile</a>
+              <a href="contact.html" class="btn btn-primary">Contact</a>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <div class="service-card-header">
+              <div class="service-avatar av-green">🔩</div>
+              <div>
+                <div class="service-name">Agnes Nabirye</div>
+                <div class="service-category-tag">Auto Electrician</div>
+              </div>
+            </div>
+            <div class="service-rating">
+              <span class="stars">★★★★★</span>
+              <span class="rating-score">4.9</span>
+              <span class="rating-count">(55 reviews)</span>
+            </div>
+            <div class="service-info">
+              <div class="service-info-row"><span class="info-icon">📞</span> +256 701 345 102</div>
+              <div class="service-info-row"><span class="info-icon">📍</span> Kalerwe, Kawempe</div>
+              <div class="service-info-row"><span class="info-icon">🕐</span> Mon–Sat, 8am–6pm</div>
+              <div class="service-info-row"><span class="info-icon">💼</span> Auto electrical & AC</div>
+            </div>
+            <div class="service-card-footer">
+              <a href="contact.html" class="btn btn-outline">Profile</a>
+              <a href="contact.html" class="btn btn-primary">Contact</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Cleaners & Others -->
+      <div>
+        <div style="display:flex;align-items:center;gap:14px;margin-bottom:28px;">
+          <div style="width:46px;height:46px;background:var(--clay);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.3rem;flex-shrink:0;">🧹</div>
+          <div>
+            <h3 style="font-family:'DM Sans',sans-serif;font-size:1.1rem;font-weight:700;color:var(--earth);margin-bottom:2px;">Cleaners & Others</h3>
+            <p style="font-size:.82rem;color:var(--muted);">30+ verified providers in Kampala</p>
+          </div>
+        </div>
+        <div class="service-grid">
+
+          <div class="service-card">
+            <div class="service-card-header">
+              <div class="service-avatar av-purple">🧹</div>
+              <div>
+                <div class="service-name">Scovia Nassimbwa</div>
+                <div class="service-category-tag">House Cleaner</div>
+              </div>
+            </div>
+            <div class="service-rating">
+              <span class="stars">★★★★★</span>
+              <span class="rating-score">5.0</span>
+              <span class="rating-count">(34 reviews)</span>
+            </div>
+            <div class="service-info">
+              <div class="service-info-row"><span class="info-icon">📞</span> +256 770 890 234</div>
+              <div class="service-info-row"><span class="info-icon">📍</span> Najjera, Kira</div>
+              <div class="service-info-row"><span class="info-icon">🕐</span> Mon–Sun, 7am–5pm</div>
+              <div class="service-info-row"><span class="info-icon">💼</span> Deep clean & laundry</div>
+            </div>
+            <div class="service-card-footer">
+              <a href="contact.html" class="btn btn-outline">Profile</a>
+              <a href="contact.html" class="btn btn-primary">Contact</a>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <div class="service-card-header">
+              <div class="service-avatar av-purple">🪟</div>
+              <div>
+                <div class="service-name">Henry Okello</div>
+                <div class="service-category-tag">Painter & Decorator</div>
+              </div>
+            </div>
+            <div class="service-rating">
+              <span class="stars">★★★★☆</span>
+              <span class="rating-score">4.3</span>
+              <span class="rating-count">(48 reviews)</span>
+            </div>
+            <div class="service-info">
+              <div class="service-info-row"><span class="info-icon">📞</span> +256 752 901 567</div>
+              <div class="service-info-row"><span class="info-icon">📍</span> Kisenyi, Central</div>
+              <div class="service-info-row"><span class="info-icon">🕐</span> Mon–Sat, 8am–6pm</div>
+              <div class="service-info-row"><span class="info-icon">💼</span> Interior & exterior</div>
+            </div>
+            <div class="service-card-footer">
+              <a href="contact.html" class="btn btn-outline">Profile</a>
+              <a href="contact.html" class="btn btn-primary">Contact</a>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <div class="service-card-header">
+              <div class="service-avatar av-green">🌿</div>
+              <div>
+                <div class="service-name">David Mwanga</div>
+                <div class="service-category-tag">Gardener</div>
+              </div>
+            </div>
+            <div class="service-rating">
+              <span class="stars">★★★★★</span>
+              <span class="rating-score">4.7</span>
+              <span class="rating-count">(22 reviews)</span>
+            </div>
+            <div class="service-info">
+              <div class="service-info-row"><span class="info-icon">📞</span> +256 785 012 345</div>
+              <div class="service-info-row"><span class="info-icon">📍</span> Muyenga, Makindye</div>
+              <div class="service-info-row"><span class="info-icon">🕐</span> Mon–Sat, 6am–4pm</div>
+              <div class="service-info-row"><span class="info-icon">💼</span> Landscaping & mowing</div>
+            </div>
+            <div class="service-card-footer">
+              <a href="contact.html" class="btn btn-outline">Profile</a>
+              <a href="contact.html" class="btn btn-primary">Contact</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div style="text-align:center;margin-top:48px;">
+        <a href="#" class="btn btn-outline" style="padding:14px 40px;">Load More Providers</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Register as Provider CTA ── -->
+  <section style="background: var(--clay); padding: 60px 24px; text-align:center;">
+    <div style="max-width:580px;margin:0 auto;">
+      <h2 style="color:#fff;font-size:clamp(1.7rem,4vw,2.4rem);margin-bottom:14px;">Are You a Service Provider?</h2>
+      <p style="color:rgba(255,255,255,.8);margin-bottom:28px;font-size:1rem;">Register your business on TrustedKla and get found by thousands of Kampala customers every month.</p>
+      <a href="contact.html" class="btn btn-white" style="padding:14px 36px;">Register for Free →</a>
+    </div>
+  </section>
+
+  <!-- ── Footer ── -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">
+          <div class="logo-icon">🏠</div>
+          <div>
+            <div class="logo-text">TrustedKla</div>
+            <div class="logo-sub">Kampala, Uganda</div>
+          </div>
+        </a>
+        <p>Kampala's most trusted platform for finding verified rental houses and reliable local service providers.</p>
+        <div class="footer-social">
+          <a href="#" class="social-link">f</a>
+          <a href="#" class="social-link">𝕏</a>
+          <a href="#" class="social-link">in</a>
+          <a href="#" class="social-link">📱</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Housing</h5>
+        <ul>
+          <li><a href="housing.html">All Listings</a></li>
+          <li><a href="housing.html">Apartments</a></li>
+          <li><a href="housing.html">Standalone Homes</a></li>
+          <li><a href="housing.html">Studios</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Services</h5>
+        <ul>
+          <li><a href="services.html">All Providers</a></li>
+          <li><a href="services.html">Plumbers</a></li>
+          <li><a href="services.html">Electricians</a></li>
+          <li><a href="services.html">Mechanics</a></li>
+          <li><a href="services.html">Cleaners</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Company</h5>
+        <ul>
+          <li><a href="contact.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Use</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 TrustedKla. All rights reserved. Kampala, Uganda.</span>
+      <div style="display:flex;gap:20px;">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('mobileNav').classList.toggle('open');
+    }
+    document.querySelectorAll('.filter-pill').forEach(pill => {
+      pill.addEventListener('click', () => {
+        document.querySelectorAll('.filter-pill').forEach(p => p.classList.remove('active'));
+        pill.classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>

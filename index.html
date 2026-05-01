@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trusted Housing & Services Finder — Kampala</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ── Navigation ── -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-icon">🏠</div>
+        <div>
+          <div class="logo-text">TrustedKla</div>
+          <div class="logo-sub">Kampala, Uganda</div>
+        </div>
+      </a>
+      <div class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="housing.html">Housing</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+        <a href="housing.html" class="nav-cta btn">List Property</a>
+      </div>
+      <div class="nav-toggle" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+    <div class="nav-mobile" id="mobileNav">
+      <a href="index.html" class="active">Home</a>
+      <a href="housing.html">Housing</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+      <a href="housing.html" class="btn btn-primary" style="margin-top:8px;justify-content:center;">List Property</a>
+    </div>
+  </nav>
+
+  <!-- ── Hero ── -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-tag">Serving Greater Kampala & Environs</div>
+      <h1>Find Your Perfect<br><span>Home & Services</span><br>in Kampala</h1>
+      <p>Discover verified rental houses, apartments, and trusted local service providers — all in one place, built for Kampala.</p>
+
+      <div class="hero-search">
+        <input type="text" placeholder="Search by area, service, or type…" />
+        <select>
+          <option>🏠 Housing</option>
+          <option>🔧 Services</option>
+          <option>📍 All Listings</option>
+        </select>
+        <button class="btn btn-primary">🔍 Search</button>
+      </div>
+
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <strong>1,240+</strong>
+          <span>Active Listings</span>
+        </div>
+        <div class="hero-stat">
+          <strong>380+</strong>
+          <span>Service Providers</span>
+        </div>
+        <div class="hero-stat">
+          <strong>98%</strong>
+          <span>Verified Listings</span>
+        </div>
+        <div class="hero-stat">
+          <strong>32</strong>
+          <span>Kampala Parishes</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Featured Houses ── -->
+  <section style="background: var(--sand);">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-label">Featured Rentals</span>
+          <h2 class="section-title">Popular Houses in Kampala</h2>
+          <p class="section-sub">Hand-picked, verified rental properties across key Kampala neighborhoods.</p>
+        </div>
+        <a href="housing.html" class="btn btn-outline">View All Houses →</a>
+      </div>
+
+      <div class="house-grid">
+
+        <!-- Card 1 -->
+        <div class="house-card">
+          <div class="house-card-img">
+            <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=600&q=80" alt="Modern apartment in Kololo" />
+            <div class="badge-group">
+              <span class="house-type-badge">Apartment</span>
+              <span class="verified-badge">Verified</span>
+            </div>
+          </div>
+          <div class="house-card-body">
+            <div class="house-card-top">
+              <div class="house-price">UGX 1,200,000 <span>/ month</span></div>
+            </div>
+            <div class="house-title">Modern 3-Bedroom Apartment</div>
+            <div class="house-location">Kololo, Kampala Central</div>
+            <p class="house-desc">Spacious, sunlit apartment with balcony views, borehole water, 24hr security, and backup power.</p>
+            <div class="house-features">
+              <span class="house-feat">🛏 3 Beds</span>
+              <span class="house-feat">🚿 2 Baths</span>
+              <span class="house-feat">🅿️ Parking</span>
+            </div>
+            <div class="house-card-footer">
+              <span class="verified-badge">Verified</span>
+              <a href="housing.html" class="btn btn-primary" style="padding:9px 20px;font-size:.85rem;">View Details</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="house-card">
+          <div class="house-card-img">
+            <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=600&q=80" alt="Family home in Ntinda" />
+            <div class="badge-group">
+              <span class="house-type-badge">Standalone</span>
+              <span class="verified-badge">Verified</span>
+            </div>
+          </div>
+          <div class="house-card-body">
+            <div class="house-card-top">
+              <div class="house-price">UGX 2,500,000 <span>/ month</span></div>
+            </div>
+            <div class="house-title">4-Bedroom Family Home</div>
+            <div class="house-location">Ntinda, Nakawa Division</div>
+            <p class="house-desc">Walled compound with large garden, servants' quarters, borehole, and gated community access.</p>
+            <div class="house-features">
+              <span class="house-feat">🛏 4 Beds</span>
+              <span class="house-feat">🚿 3 Baths</span>
+              <span class="house-feat">🌳 Garden</span>
+            </div>
+            <div class="house-card-footer">
+              <span class="verified-badge">Verified</span>
+              <a href="housing.html" class="btn btn-primary" style="padding:9px 20px;font-size:.85rem;">View Details</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="house-card">
+          <div class="house-card-img">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80" alt="Studio in Bukoto" />
+            <div class="badge-group">
+              <span class="house-type-badge">Studio</span>
+              <span class="verified-badge">Verified</span>
+            </div>
+          </div>
+          <div class="house-card-body">
+            <div class="house-card-top">
+              <div class="house-price">UGX 450,000 <span>/ month</span></div>
+            </div>
+            <div class="house-title">Cozy Studio Apartment</div>
+            <div class="house-location">Bukoto, Kawempe Division</div>
+            <p class="house-desc">Clean, self-contained studio ideal for students and young professionals. Near main taxi stage.</p>
+            <div class="house-features">
+              <span class="house-feat">🛏 1 Bed</span>
+              <span class="house-feat">🚿 1 Bath</span>
+              <span class="house-feat">⚡ Solar</span>
+            </div>
+            <div class="house-card-footer">
+              <span class="verified-badge">Verified</span>
+              <a href="housing.html" class="btn btn-primary" style="padding:9px 20px;font-size:.85rem;">View Details</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Why Us ── -->
+  <section class="why-section">
+    <div class="container">
+      <span class="section-label">Why Choose Us</span>
+      <h2 class="section-title">Built for Kampala Residents</h2>
+      <p class="section-sub">We know Kampala — from Kisenyi to Muyenga. Every listing and provider is screened and verified.</p>
+
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-icon">✅</div>
+          <h4>Verified Listings Only</h4>
+          <p>Every house and service provider is physically verified by our team before appearing on the platform.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">📍</div>
+          <h4>Hyper-Local Coverage</h4>
+          <p>We cover all Kampala divisions — Central, Nakawa, Rubaga, Kawempe, Makindye — and surrounding areas.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">⭐</div>
+          <h4>Genuine Reviews</h4>
+          <p>Real ratings from real Kampala tenants and service users. No fake reviews, no paid promotion.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">📞</div>
+          <h4>Direct Contact</h4>
+          <p>Connect directly with landlords and service providers — no middlemen, no hidden broker fees.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Popular Services ── -->
+  <section style="background: var(--cream);">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-label">Local Services</span>
+          <h2 class="section-title">Trusted Service Providers</h2>
+          <p class="section-sub">Plumbers, electricians, mechanics and more — all based in Kampala.</p>
+        </div>
+        <a href="services.html" class="btn btn-outline">View All Services →</a>
+      </div>
+
+      <div class="service-grid">
+
+        <!-- Service 1 -->
+        <div class="service-card">
+          <div class="service-card-header">
+            <div class="service-avatar av-blue">🔧</div>
+            <div>
+              <div class="service-name">Moses Ssemakula</div>
+              <div class="service-category-tag">Plumber</div>
+            </div>
+          </div>
+          <div class="service-rating">
+            <span class="stars">★★★★★</span>
+            <span class="rating-score">4.9</span>
+            <span class="rating-count">(87 reviews)</span>
+          </div>
+          <div class="service-info">
+            <div class="service-info-row"><span class="info-icon">📞</span> +256 700 123 456</div>
+            <div class="service-info-row"><span class="info-icon">📍</span> Ntinda, Nakawa</div>
+            <div class="service-info-row"><span class="info-icon">🕐</span> Available: Mon–Sat, 7am–7pm</div>
+          </div>
+          <div class="service-card-footer">
+            <a href="services.html" class="btn btn-outline">View Profile</a>
+            <a href="contact.html" class="btn btn-primary">Contact</a>
+          </div>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="service-card">
+          <div class="service-card-header">
+            <div class="service-avatar av-orange">⚡</div>
+            <div>
+              <div class="service-name">Grace Nakamya</div>
+              <div class="service-category-tag">Electrician</div>
+            </div>
+          </div>
+          <div class="service-rating">
+            <span class="stars">★★★★★</span>
+            <span class="rating-score">4.8</span>
+            <span class="rating-count">(62 reviews)</span>
+          </div>
+          <div class="service-info">
+            <div class="service-info-row"><span class="info-icon">📞</span> +256 772 987 654</div>
+            <div class="service-info-row"><span class="info-icon">📍</span> Kololo, Central</div>
+            <div class="service-info-row"><span class="info-icon">🕐</span> Available: Mon–Sun, 8am–6pm</div>
+          </div>
+          <div class="service-card-footer">
+            <a href="services.html" class="btn btn-outline">View Profile</a>
+            <a href="contact.html" class="btn btn-primary">Contact</a>
+          </div>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="service-card">
+          <div class="service-card-header">
+            <div class="service-avatar av-green">🔩</div>
+            <div>
+              <div class="service-name">Ronald Kiggundu</div>
+              <div class="service-category-tag">Auto Mechanic</div>
+            </div>
+          </div>
+          <div class="service-rating">
+            <span class="stars">★★★★☆</span>
+            <span class="rating-score">4.6</span>
+            <span class="rating-count">(124 reviews)</span>
+          </div>
+          <div class="service-info">
+            <div class="service-info-row"><span class="info-icon">📞</span> +256 755 456 789</div>
+            <div class="service-info-row"><span class="info-icon">📍</span> Wandegeya, Kawempe</div>
+            <div class="service-info-row"><span class="info-icon">🕐</span> Available: Mon–Sat, 7am–8pm</div>
+          </div>
+          <div class="service-card-footer">
+            <a href="services.html" class="btn btn-outline">View Profile</a>
+            <a href="contact.html" class="btn btn-primary">Contact</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CTA Banner ── -->
+  <section style="background: var(--clay); padding: 60px 24px; text-align:center;">
+    <div style="max-width:600px;margin:0 auto;">
+      <h2 style="color:#fff;font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:14px;">Have a Property or Service to List?</h2>
+      <p style="color:rgba(255,255,255,.8);margin-bottom:28px;font-size:1rem;">Join 1,200+ Kampala landlords and service providers already on TrustedKla.</p>
+      <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;">
+        <a href="contact.html" class="btn btn-white">List Your Property</a>
+        <a href="contact.html" class="btn" style="background:rgba(255,255,255,.15);color:#fff;border:2px solid rgba(255,255,255,.4);">Register as Provider</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Footer ── -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">
+          <div class="logo-icon">🏠</div>
+          <div>
+            <div class="logo-text">TrustedKla</div>
+            <div class="logo-sub">Kampala, Uganda</div>
+          </div>
+        </a>
+        <p>Kampala's most trusted platform for finding verified rental houses and reliable local service providers.</p>
+        <div class="footer-social">
+          <a href="#" class="social-link">f</a>
+          <a href="#" class="social-link">𝕏</a>
+          <a href="#" class="social-link">in</a>
+          <a href="#" class="social-link">📱</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Housing</h5>
+        <ul>
+          <li><a href="housing.html">All Listings</a></li>
+          <li><a href="housing.html">Apartments</a></li>
+          <li><a href="housing.html">Standalone Homes</a></li>
+          <li><a href="housing.html">Studios</a></li>
+          <li><a href="housing.html">Commercial Spaces</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Services</h5>
+        <ul>
+          <li><a href="services.html">All Providers</a></li>
+          <li><a href="services.html">Plumbers</a></li>
+          <li><a href="services.html">Electricians</a></li>
+          <li><a href="services.html">Mechanics</a></li>
+          <li><a href="services.html">Cleaners</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Company</h5>
+        <ul>
+          <li><a href="contact.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#">List Property</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Use</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 TrustedKla. All rights reserved. Kampala, Uganda.</span>
+      <div style="display:flex;gap:20px;">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('mobileNav').classList.toggle('open');
+    }
+  </script>
+</body>
+</html>
